@@ -1,0 +1,17 @@
+{
+  "app_name": "DesaDigital",
+  "entity": {
+    "key": "penduduk",
+    "text_field": "nama",
+    "create_fields": {
+      "nik": "3322990000000099",
+      "dusun_id": "1",
+      "rt": "009",
+      "rw": "009",
+      "jenis_kelamin": "Laki-laki",
+      "tanggal_lahir": "1990-01-01",
+      "pekerjaan": "Petani",
+      "status": "Tetap"
+    }
+  }
+}
